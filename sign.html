@@ -1,94 +1,176 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="index.css">
-    <link rel="stylesheet" href="/css/media.css">
-    <link rel="shortcut icon" href="" type="image/x-icon">
-    <title>www.jevisexcell.com</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="index.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+JP:wght@300;400;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+  <title>Sign Up — JEVIS</title>
+  <style>
+    .auth-page {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .auth-art {
+      background: url('/image/solo-leveling-3840x2160-16126.jpg') center/cover no-repeat;
+      position: relative;
+    }
+    .auth-art::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to right, transparent 60%, var(--black));
+    }
+    .auth-art-text {
+      position: absolute;
+      bottom: 60px; left: 50px;
+      z-index: 1;
+    }
+    .auth-art-text h2 {
+      font-family: var(--font-display);
+      font-size: 56px;
+      letter-spacing: 4px;
+      color: var(--white);
+      line-height: 1;
+    }
+    .auth-art-text p {
+      font-family: var(--font-ja);
+      font-size: 13px;
+      color: rgba(245,245,240,0.55);
+      margin-top: 10px;
+    }
+    .auth-form-side {
+      background: var(--black);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 80px 70px;
+    }
+    .auth-back {
+      position: absolute;
+      top: 28px; left: 60px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gray);
+      transition: color 0.2s;
+      z-index: 10;
+    }
+    .auth-back:hover { color: var(--white); }
+    .auth-form-side .logo-text {
+      font-family: var(--font-display);
+      font-size: 30px;
+      letter-spacing: 5px;
+      color: var(--white);
+      margin-bottom: 40px;
+    }
+    .auth-form-side h1 {
+      font-family: var(--font-display);
+      font-size: 48px;
+      letter-spacing: 3px;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+    .auth-form-side > p {
+      font-family: var(--font-ja);
+      font-size: 13px;
+      color: var(--gray);
+      margin-bottom: 40px;
+    }
+    .form-group {
+      margin-bottom: 20px;
+    }
+    .form-group label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gray);
+      margin-bottom: 8px;
+    }
+    .form-group input {
+      width: 100%;
+      height: 52px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 2px;
+      padding: 0 18px;
+      color: var(--white);
+      font-family: var(--font-ja);
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .form-group input:focus { border-color: var(--red); }
+    .form-group input::placeholder { color: rgba(245,245,240,0.2); }
+    .auth-submit {
+      width: 100%;
+      height: 52px;
+      background: var(--red);
+      border: none;
+      border-radius: 2px;
+      color: var(--white);
+      font-family: var(--font-body);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      cursor: pointer;
+      margin-top: 8px;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .auth-submit:hover { background: var(--red-dim); transform: translateY(-1px); }
+    .auth-switch {
+      font-family: var(--font-ja);
+      font-size: 13px;
+      color: var(--gray);
+      margin-top: 24px;
+      text-align: center;
+    }
+    .auth-switch a { color: var(--white); font-weight: 700; }
+    @media (max-width: 768px) {
+      .auth-page { grid-template-columns: 1fr; }
+      .auth-art { display: none; }
+      .auth-form-side { padding: 80px 24px; }
+      .auth-back { left: 24px; }
+    }
+  </style>
 </head>
-
 <body>
-    <header>
-        <div class="logo"><a href="/index.html">Jevis</a></div>
-        <div class="hamburger">
-            <div class="line"></div>
-            <div class="line"></div>
-            <div class="line"></div>
-        </div>
-        <nav class="navbar">
-            <ul>
-                <li><a href="" class="active">Home</a></li>
-                <li><a href="">About</a></li>
-                <li><a href="">Services</a></li>
-                <li><a href="">Contact</a></li>
-                <div class="btn">
-                    <a href="sign.html"><button>Log In</button></a>
-                </div>
-            </ul>
-        </nav>
-    </header>
-
-
-
-    <form action="" method="post">
-
-        <div class="form-container">
-            <div class="inner-container">
-                <div class="img"></div>
-                <div class="inner-container-info">
-                    <input type="text" placeholder="FirstName">
-                    <input type="text" placeholder="LastName">
-                    <input type="text" placeholder="Email">
-                    <textarea name="" placeholder="Message" id=""></textarea>
-                    <div class="button">
-                        <button>Submit</button>
-                    </div>
-                </div>
-
-            </div>
-
-
-        </div>
-    </form>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+  <a href="index.html" class="auth-back">← Back</a>
+  <div class="auth-page">
+    <div class="auth-art">
+      <div class="auth-art-text">
+        <h2>Your Universe<br>Awaits</h2>
+        <p>Thousands of anime. One account.</p>
+      </div>
+    </div>
+    <div class="auth-form-side">
+      <span class="logo-text">JEVIS</span>
+      <h1>Join Now</h1>
+      <p>Create your free account and start watching.</p>
+      <div class="form-group">
+        <label>First Name</label>
+        <input type="text" placeholder="Tanjiro">
+      </div>
+      <div class="form-group">
+        <label>Last Name</label>
+        <input type="text" placeholder="Kamado">
+      </div>
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" placeholder="you@example.com">
+      </div>
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" placeholder="••••••••">
+      </div>
+      <button class="auth-submit">Create Account</button>
+      <p class="auth-switch">Already have an account? <a href="#">Log in</a></p>
+    </div>
+  </div>
 </body>
-<script src="/js/index.js"></script>
-
 </html>

@@ -1,373 +1,274 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="index.css">
-    <link rel="stylesheet" href="/css/media.css">
-    <link rel="stylesheet" href="/css/images.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
-    <link rel="shortcut icon" href="/image/fushiguro-megumi-jujutsu-kaisen-red-rage-desktop-wallpaper.jpg" type="image/x-icon">
-    <title>www.jevisexcell.com</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+JP:wght@300;400;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="shortcut icon" href="/image/fushiguro-megumi-jujutsu-kaisen-red-rage-desktop-wallpaper.jpg" type="image/x-icon">
+  <title>JEVIS — Anime Universe</title>
 </head>
 <body>
-        <section class="intro-container">
 
-    <header id="head">
-        <div class="logo"><a href="index.html">Jevis</a></div>
-        <div class="hamburger">
-            <div class="line"></div>
-            <div class="line"></div>
-            <div class="line"></div>
-        </div>
-        <nav class="navbar">
-            <ul>
-                <li><a href="index.html" class="active">Home</a></li>
-                <li><a href="">Anime</a></li>
-                <li><a href="">Movies</a></li>
-                <li><a href="">Manga</a></li>
-                <li><a href="">Blog</a></li>
-                <li><a href="">Pages</a></li>
-                <li><a href="">Popular</a></li>
-            <div class="btn">
-                <a href="sign.html"><button>Sign Up</button></a>
-            </div>
-            </ul>
-        </nav>
-    </header>
-    </section>
-
-
-<section class="full-width">
-    <div class="flex-conatiner">   
-        <div class="top-in">
-            <h1 class="trending">Trending Anime</h1>
-        </div>
-    <!-- <div class="see"> -->
-    <!-- <a href="javascript:show('hide')" class="seen"  id="hideLink ">See Less <i class="fa-solid fa-greater-than"></i></a> -->
-        <!-- <a href="javascript:show('hide')" class="s" id="showLink">See All <i class="fa-solid fa-greater-than"></i></a> -->
-    <!-- </div> -->
-     </div>
-    <div class="tr">
-<div class="full-width-container">
-<div class="card-container">
-    <div class="cards one">
-        <div class="left-content">
-            <h3 class="content ">One Punch Man</h3>
-            <p>Action, Adventure</p>
-        </div>
+  <!-- NAV -->
+  <header id="head">
+    <div class="logo"><a href="index.html">JEVIS</a></div>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
     </div>
-    <div class="cards two">
-        <div class="left-content">
-            <h3 class="content">Chainsaw Man</h3>
-            <p>Action, Horror, Fantasy</p>
-        </div>
+    <nav class="navbar" id="navbar">
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="#">Anime</a></li>
+        <li><a href="#">Movies</a></li>
+        <li><a href="#">Manga</a></li>
+        <li><a href="#">Popular</a></li>
+      </ul>
+      <a href="sign.html" class="nav-cta">Sign Up</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-slides">
+      <div class="hero-slide active" style="background-image:url('/image/attack-on-titan-eren-vs-titan-desktop-wallpaper-4k.jpg')"></div>
+      <div class="hero-slide" style="background-image:url('/image/fushiguro-megumi-jujutsu-kaisen-red-rage-desktop-wallpaper.jpg')"></div>
+      <div class="hero-slide" style="background-image:url('/image/demon-slayer-zenitsu-sunflowers-desktop-wallpaper.jpg')"></div>
+      <div class="hero-slide" style="background-image:url('/image/levi-ackerman-3dmg-gear-sunset-battle-desktop-wallpaper.jpg')"></div>
     </div>
-    <div class="cards three">
-        <div class="left-content">
-            <h3 class="content">Jujutsu Kaisen</h3>
-            <p>Exorcist, Monsters</p>
-        </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-label">NOW TRENDING</p>
+      <h1 class="hero-title" id="heroTitle">Attack on Titan</h1>
+      <p class="hero-desc" id="heroDesc">Military, Survival, Revenge — humanity's last stand against colossal titans beyond the walls.</p>
+      <div class="hero-actions">
+        <button class="btn-primary"><i class="fa-solid fa-play"></i> Watch Trailer</button>
+        <button class="btn-ghost">More Info</button>
+      </div>
     </div>
-    <div class="cards four">
-        <div class="left-content">
-            <h3 class="content">Death Note</h3>
-            <p>Crime, Mind Games, Secret Identity</p>
-        </div>
+    <div class="hero-dots">
+      <span class="dot active" data-idx="0"></span>
+      <span class="dot" data-idx="1"></span>
+      <span class="dot" data-idx="2"></span>
+      <span class="dot" data-idx="3"></span>
     </div>
-    <div class="cards five">
-        <div class="left-content">
-            <h3 class="content">Spy X Family</h3>
-            <p>Espionage, Assassins, Shounen</p>
-        </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
     </div>
-    <div class="cards six">
-        <div class="left-content">
-            <h3 class="content">Blue Exorcist</h3>
-            <p>Demons, Monster School, Exorcists</p>
-        </div>
+  </section>
+
+  <!-- TRENDING -->
+  <section class="section" id="trending">
+    <div class="section-header">
+      <div class="section-tag">01</div>
+      <h2 class="section-title">Trending Now</h2>
+      <div class="section-line"></div>
     </div>
-</div>
-</div>
+    <div class="cards-grid">
+      <div class="card" style="--bg:url('/image/saitama-one-punch-man-heroic-stance-desktop-wallpaper.jpg')">
+        <div class="card-badge">Action</div>
+        <div class="card-body">
+          <h3>One Punch Man</h3>
+          <p>Action · Adventure</p>
+        </div>
+      </div>
+      <div class="card" style="--bg:url('/image/wallpapersden.com_chainsaw-man-5k-denji-cool-2022_6400x4000.jpg')">
+        <div class="card-badge">Horror</div>
+        <div class="card-body">
+          <h3>Chainsaw Man</h3>
+          <p>Action · Horror · Fantasy</p>
+        </div>
+      </div>
+      <div class="card" style="--bg:url('/image/fushiguro-megumi-jujutsu-kaisen-red-rage-desktop-wallpaper.jpg')">
+        <div class="card-badge">Supernatural</div>
+        <div class="card-body">
+          <h3>Jujutsu Kaisen</h3>
+          <p>Exorcists · Monsters</p>
+        </div>
+      </div>
+      <div class="card" style="--bg:url('/image/ryuk-death-note-ai-3840x2160-14431.jpg')">
+        <div class="card-badge">Thriller</div>
+        <div class="card-body">
+          <h3>Death Note</h3>
+          <p>Crime · Mind Games</p>
+        </div>
+      </div>
+      <div class="card" style="--bg:url('/image/anya-forger-aesthetic-blue-spy-x-family-anime-desktop-wallpaper-4k.jpg')">
+        <div class="card-badge">Shounen</div>
+        <div class="card-body">
+          <h3>Spy × Family</h3>
+          <p>Espionage · Assassins</p>
+        </div>
+      </div>
+      <div class="card" style="--bg:url('/image/blue-exorcist-rin-okumura-epic-anime-desktop-wallpaper-4k.jpg')">
+        <div class="card-badge">Fantasy</div>
+        <div class="card-body">
+          <h3>Blue Exorcist</h3>
+          <p>Demons · School · Exorcists</p>
+        </div>
+      </div>
     </div>
+  </section>
 
-
-<div class="second-section">
- <div class="flex-conatiner">   
-    <div class="top-in">
-        <h1 class="trending">New Release</h1>
+  <!-- FEATURED SPOTLIGHT -->
+  <section class="spotlight">
+    <div class="spotlight-img" style="background-image:url('/image/tanjiro-nezuko-autumn-forest-romantic-ultrawide-wallpaper-4k.jpg')"></div>
+    <div class="spotlight-content">
+      <p class="spotlight-label">Featured Series</p>
+      <h2 class="spotlight-title">Demon Slayer</h2>
+      <div class="spotlight-meta">
+        <span><i class="fa-solid fa-star"></i> 9.2</span>
+        <span>2019 · Ongoing</span>
+        <span>Action · Drama</span>
+      </div>
+      <p class="spotlight-desc">Tanjiro Kamado's family was slaughtered and his sister Nezuko turned into a demon. He vows to become a Demon Slayer and find a cure — a journey of blood, blades, and brotherhood.</p>
+      <div class="spotlight-actions">
+        <button class="btn-primary"><i class="fa-solid fa-play"></i> Watch Now</button>
+        <button class="btn-ghost">+ Watchlist</button>
+      </div>
     </div>
-<!-- <div class="see"> -->
-    <!-- <a href="javascript:show('hide')" class="s" id="showLink ">See All <i class="fa-solid fa-greater-than"></i></a> -->
-    <!-- <a href="javascript:show('hide')" class="seen" id="hideLink ">See Less <i class="fa-solid fa-greater-than"></i></a> -->
+  </section>
 
-<!-- </div> -->
- </div>
-<div class="second-tri">
-<div class="full-width-container">
-<div class="card-container">
-    <div class="cards seven">
-        <div class="left-content">
-            <h3 class="content">Solo Leveling            </h3>
-            <p>Action, Dungeon, Game Elements</p>
-        </div>
+  <!-- NEW RELEASES -->
+  <section class="section section-dark" id="new-release">
+    <div class="section-header">
+      <div class="section-tag">02</div>
+      <h2 class="section-title">New Releases</h2>
+      <div class="section-line"></div>
     </div>
-    <div class="cards eight">
-        <div class="left-content up">
-            <h3 class="content">Dr. Stone</h3>
-            <p>Sci Fi, Person In A Strange World, Prehistoric</p>
+    <div class="cards-grid">
+      <div class="card" style="--bg:url('/image/solo-leveling-3840x2160-16126.jpg')">
+        <div class="card-badge new">New</div>
+        <div class="card-body">
+          <h3>Solo Leveling</h3>
+          <p>Action · Dungeon · Game</p>
         </div>
+      </div>
+      <div class="card" style="--bg:url('/image/dr-stone-senku-beige-desktop-wallpaper.jpg')">
+        <div class="card-badge new">New</div>
+        <div class="card-body">
+          <h3>Dr. Stone</h3>
+          <p>Sci-Fi · Prehistoric</p>
+        </div>
+      </div>
+      <div class="card" style="--bg:url('/image/hxh-gon-freecss-with-backpack-desktop-wallpaper.jpg')">
+        <div class="card-badge">Classic</div>
+        <div class="card-body">
+          <h3>Hunter × Hunter</h3>
+          <p>Drama · Monsters · Power</p>
+        </div>
+      </div>
+      <div class="card" style="--bg:url('/image/naruto-on-tree-branch-autumn-leaves-desktop-wallpaper-4k.jpg')">
+        <div class="card-badge">Classic</div>
+        <div class="card-body">
+          <h3>Naruto</h3>
+          <p>Ninja · Drama · Rivalry</p>
+        </div>
+      </div>
+      <div class="card" style="--bg:url('/image/monkey-d-luffy-one-piece-dynamic-entry-desktop-wallpaper.jpg')">
+        <div class="card-badge">Classic</div>
+        <div class="card-body">
+          <h3>One Piece</h3>
+          <p>Pirates · Shounen · Power</p>
+        </div>
+      </div>
+      <div class="card" style="--bg:url('/image/epic-goku-vegeta-battle-art-dbz-desktop-wallpaper-4k.jpg')">
+        <div class="card-badge">Legend</div>
+        <div class="card-body">
+          <h3>Dragon Ball</h3>
+          <p>Shounen · Action · Power</p>
+        </div>
+      </div>
     </div>
-    <div class="cards nine">
-        <div class="left-content">
-            <h3 class="content">Hunter x Hunter</h3>
-            <p>Drama, Monsters, Superpowers</p>
-        </div>
+  </section>
+
+  <!-- POPULAR -->
+  <section class="section" id="popular">
+    <div class="section-header">
+      <div class="section-tag">03</div>
+      <h2 class="section-title">Popular Picks</h2>
+      <div class="section-line"></div>
     </div>
-    <div class="cards ten">
-        <div class="left-content">
-            <h3 class="content">Naruto
-            </h3>
-            <p>Ninja, Drama, Rivalries</p>
-        </div>
+    <div class="cards-grid">
+      <div class="card" style="--bg:url('/image/ichigo-kurosaki-bleach-desktop-wallpaper-4k.jpg')">
+        <div class="card-body"><h3>Bleach</h3><p>Afterlife · Swordplay</p></div>
+      </div>
+      <div class="card" style="--bg:url('/image/alucard-hellsing-kaneki-ken-tokyo-ghoul-desktop-wallpaper-4k.jpg')">
+        <div class="card-body"><h3>Tokyo Ghoul</h3><p>Psychological · Seinen</p></div>
+      </div>
+      <div class="card" style="--bg:url('/image/my-hero-academia-izuku-epic-desktop-wallpaper-4k.jpg')">
+        <div class="card-body"><h3>My Hero Academia</h3><p>Superheroes · School Life</p></div>
+      </div>
+      <div class="card" style="--bg:url('/image/attack-on-titan-eren-vs-titan-desktop-wallpaper-4k.jpg')">
+        <div class="card-body"><h3>Attack on Titan</h3><p>Military · Survival</p></div>
+      </div>
+      <div class="card" style="--bg:url('/image/dandadan-anime-momo-okarun-4k-wallpaper-uhdpaper.com-65@2@b.jpg')">
+        <div class="card-badge new">Hot</div>
+        <div class="card-body"><h3>Dandadan</h3><p>Supernatural · Action</p></div>
+      </div>
+      <div class="card" style="--bg:url('/image/wp13347144-fire-force-4k-pc-wallpapers.jpg')">
+        <div class="card-body"><h3>Fire Force</h3><p>Firefighters · Action</p></div>
+      </div>
     </div>
-    <div class="cards none">
-        <div class="left-content">
-            <h3 class="content">One Piece
-            </h3>
-            <p>Pirates, Shounen, Superpowers</p>
-        </div>
+  </section>
+
+  <!-- GENRES -->
+  <section class="genres-section">
+    <div class="section-header">
+      <div class="section-tag">04</div>
+      <h2 class="section-title">Browse by Genre</h2>
+      <div class="section-line"></div>
     </div>
-    <div class="cards non">
-        <div class="left-content">
-            <h3 class="content">Dragon Ball </h3>
-            <p>Shounen, Action, Superpowers</p>
-        </div>
+    <div class="genres-grid">
+      <div class="genre-card" style="--bg:url('/image/naruto-on-tree-branch-autumn-leaves-desktop-wallpaper-4k.jpg')"><span>Drama</span></div>
+      <div class="genre-card" style="--bg:url('/image/attack-on-titan-eren-vs-titan-desktop-wallpaper-4k.jpg')"><span>Action</span></div>
+      <div class="genre-card" style="--bg:url('/image/dandadan-anime-momo-okarun-4k-wallpaper-uhdpaper.com-65@2@b.jpg')"><span>Supernatural</span></div>
+      <div class="genre-card" style="--bg:url('/image/anya-forger-aesthetic-blue-spy-x-family-anime-desktop-wallpaper-4k.jpg')"><span>Comedy</span></div>
+      <div class="genre-card" style="--bg:url('/image/sow.jpg')"><span>Romance</span></div>
+      <div class="genre-card" style="--bg:url('/image/dr-stone-senku-beige-desktop-wallpaper.jpg')"><span>Sci-Fi</span></div>
+      <div class="genre-card" style="--bg:url('/image/blue-exorcist-rin-okumura-epic-anime-desktop-wallpaper-4k.jpg')"><span>Magic</span></div>
+      <div class="genre-card" style="--bg:url('/image/solo-leveling-3840x2160-16126.jpg')"><span>Fantasy</span></div>
     </div>
-</div>
-</div>
-</div>
-<div class="complicated" id="hide">
-<div class="full-width-container up">
-    <div class="card-container">
-        <div class="cards no">
-            <div class="left-content">
-                <h3 class="content">Bleach</h3>
-                <p>Afterlife, Swordplay, Violence</p>
-            </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-text">JEVIS</span>
+        <p>Your ultimate anime universe. Stream, discover, and explore the best in Japanese animation.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <a href="#">Trending</a>
+        <a href="#">New Releases</a>
+        <a href="#">Popular</a>
+        <a href="#">Genres</a>
+      </div>
+      <div class="footer-links">
+        <h4>Account</h4>
+        <a href="sign.html">Sign Up</a>
+        <a href="#">Log In</a>
+        <a href="#">Watchlist</a>
+        <a href="#">Settings</a>
+      </div>
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-discord"></i></a>
         </div>
-        <div class="cards black">
-            <div class="left-content">
-                <h3 class="content">Black Clover</h3>
-                <p>Childhood Promise, Guilds, Adventure</p>
-            </div>
-        </div>
-        <div class="cards tok">
-            <div class="left-content">
-                <h3 class="content">Tokyo Ghoul</h3>
-                <p>Cannibalism, Psychological, Seinen</p>
-            </div>
-        </div>
-        <div class="cards hero">
-            <div class="left-content">
-                <h3 class="content">My Hero Academia</h3>
-                <p>Weak To Strong, School Life, Superheroes</p>
-            </div>
-        </div>
-        <div class="cards titan">
-            <div class="left-content">
-                <h3 class="content">Attack on Titan </h3>
-                <p>Death Of A Loved One, Military, Revenge</p>
-            </div>
-        </div>
-        <div class="cards demon">
-            <div class="left-content up">
-                <h3 class="content">Demon Slayer</h3>
-                <p>Death Of A Loved One, Siblings, Orphans, Martial Arts</p>
-            </div>
-        </div>
+      </div>
     </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Jevis. All rights reserved.</p>
     </div>
-</div>
+  </footer>
 
-
-
-<div class="second-section">
-    <div class="flex-conatiner">   
-        <div class="top-in">
-            <h1 class="trending">Popular Anime</h1>
-        </div>
-     </div>
-    <div class="second-tri">
-    <div class="full-width-container">
-    <div class="card-container">
-        <div class="cards saga">
-            <div class="left-content">
-                <h3 class="content">Vinland Saga </h3>
-                <p>England, Historical, Swordplay</p>
-            </div>
-        </div>
-        <div class="cards art">
-            <div class="left-content">
-                <h3 class="content">Sword Art Online</h3>
-                <p>Game Elements, Overpowered Main Characters, Sci Fi</p>
-            </div>
-        </div>
-        <div class="cards kai">
-            <div class="left-content">
-                <h3 class="content">Kaiju No. 8
-                </h3>
-                <p>Non-human Protagonists, Horror, Military</p>
-            </div>
-        </div>
-        <div class="cards blue">
-            <div class="left-content">
-                <h3 class="content">Blue Exorcist</h3>
-                <p>Urban Fantasy, Monster School, Exorcists</p>
-            </div>
-        </div>
-        <div class="cards tok">
-            <div class="left-content">
-                <h3 class="content">Tokyo Ghoul</h3>
-                <p>Cannibalism, Psychological, Seinen</p>
-            </div>
-        </div>
-        <div class="cards five">
-            <div class="left-content">
-                <h3 class="content">Spy X Family</h3>
-                <p>Espionage, Assassins, Shounen</p>
-            </div>
-    </div>
-    </div>
-    </div>
-    </div>
-    <div class="complicated">
-    <div class="full-width-container">
-    <div class="card-container">
-        <div class="cards pok">
-            <div class="left-content">
-                <h3 class="content">Pokemon Horizons</h3>
-                <p>Elemental Powers, School Life, Monsters</p>
-            </div>
-        </div>
-        <div class="cards rick">
-            <div class="left-content">
-                <h3 class="content">Rick and Morty</h3>
-                <p>Sci Fi</p>
-            </div>
-        </div>
-        <div class="cards da">
-            <div class="left-content">
-                <h3 class="content">Dandadan
-                </h3>
-                <p>Ecchi, Supernatural, Action</p>
-            </div>
-        </div>
-        <div class="cards two">
-            <div class="left-content">
-                <h3 class="content">Chainsaw Man</h3>
-                <p>Action, Horror, Fantasy</p>
-            </div>
-        </div>
-        <div class="cards fire">
-            <div class="left-content">
-                <h3 class="content">Fire Force
-                </h3>
-                <p>Firefighters, Violence, Comedy</p>
-            </div>
-        </div>
-        <div class="cards">
-            <div class="left-content">
-                <h3 class="content">My Hero Academia</h3>
-                <p>The stong lives, the weak dies</p>
-            </div>
-        </div>
-    </div>
-    </div>
-    </div>
-</div>
-</div>
-</section>
-
-
-
-<section class="main-two-container">
-    <div class="main-card-container">
-        <div class="host">
-<div class="info">
-    <h1>Demon Slayer</h1>
-    <p>It follows teenage Tanjiro Kamado, who strives to become a Demon Slayer after his family was slaughtered and his younger sister, Nezuko, is turned into a demon.</p>
-<div class="btns">
-<button class="watch">Watch Trailer</button>
-<button class="btnss">Read More</button>
-</div>
-        </div>
-    </div>
-</section>
-
-
-
-<section class="anime-genre">
-    <div class="anime-genre-container">
-        <div class="anime-genre-inro">
-            <div class="list-anime-genre ten">
-                <p>Drama</p>
-            </div>
-            <div class="list-anime-genre none">
-                <p>Action</p>
-            </div>
-            <div class="list-anime-genre three">
-                <p>Supernatural</p>
-            </div>
-            <div class="list-anime-genre five">
-                <p> comedy</p>
-            </div>
-        </div>
-
-        <div class="anime-genre-inro">
-        <div class="list-anime-genre date">
-            <p>Romance</p>
-        </div>
-        <div class="list-anime-genre eight">
-            <p>Sci-Fi</p>
-        </div>
-        <div class="list-anime-genre mas">
-            <p>Magic</p>
-        </div>
-        <div class="list-anime-genre black">
-            <p>Fantasy</p>
-        </div>
-    </div>
-</section>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    
+  <script src="/js/index.js"></script>
 </body>
-<script src="/js/index.js"></script>
 </html>
